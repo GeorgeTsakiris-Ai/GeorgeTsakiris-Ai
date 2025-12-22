@@ -1,16 +1,26 @@
-## Hi there 👋
+# AI Systems Developer | No-Code / Automation
 
-<!--
-**GeorgeTsakiris-Ai/GeorgeTsakiris-Ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and deploy production-ready AI systems for real business environments.
 
-Here are some ideas to get you started:
+My work focuses on:
+- AI-powered automation systems
+- LLM-driven decision logic
+- Client-ready AI workflows
+- No-code / low-code architectures
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Core Stack
+- Make.com
+- Airtable
+- OpenAI / LLMs
+- Webhooks & APIs
+
+### What This GitHub Contains
+This GitHub showcases real-world AI systems designed as
+client-ready solutions:
+- AI Lead Engines
+- AI Content Factories
+- AI Email Intelligence Systems
+- AI Analytics & Decision Agents
+
+Each repository is structured as a production system with clear
+architecture, logic, prompts, and measurable business impact.
